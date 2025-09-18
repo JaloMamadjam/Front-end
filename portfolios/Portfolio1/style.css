@@ -1,0 +1,9 @@
+h1 {
+    color: blue;
+}
+
+body {
+    background-image: radial-gradient(to bottom right, 
+    #f1fff9, #cfa1fc33,#054a49);
+    
+}

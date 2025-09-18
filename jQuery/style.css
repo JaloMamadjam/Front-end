@@ -1,0 +1,14 @@
+.header {
+    font-size: 5rem;
+    color: purple;
+}
+
+.family {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.btnClicked {
+    background-color: sienna;
+}
